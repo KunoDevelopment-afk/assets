@@ -242,6 +242,27 @@
                                    "Third Person",
                                    "Browser"
                                ]
+                  },
+                  {
+                      "Title":  "Grand Theft GTA",
+                      "Repo":  "gtgta01",
+                      "Url":  "https://github.com/kunostorage/fstor1/releases/download/gtgta01/gtgta01.zip",
+                      "Exe":  "GrandTheftGTA.exe",
+                      "Args":  "",
+                      "Header":  "https://raw.githubusercontent.com/KunoDevelopment-afk/assets/refs/heads/main/headers/gtgta01.png",
+                      "HeroWide":  "https://raw.githubusercontent.com/KunoDevelopment-afk/assets/refs/heads/main/headers/gtgta01.png",
+                      "Thumb":  "https://raw.githubusercontent.com/KunoDevelopment-afk/assets/refs/heads/main/headers/gtgta01.png",
+                      "Description":  "A fullscreen browser-hosted GTA VI prank. Skips the fake download and title screens and starts the opening cinematic immediately, then rolls straight into the punchline. Requires Chrome, Edge, Brave, Vivaldi, or Chromium and an internet connection.",
+                      "ReleaseDate":  "27 Nov, 2026",
+                      "Developer":  "grandtheftgta.com",
+                      "Publisher":  "grandtheftgta.com",
+                      "Tags":  [
+                                   "Browser",
+                                   "Cinematic",
+                                   "Prank",
+                                   "Fullscreen",
+                                   "Internet Required"
+                               ]
                   }
               ]
 }
