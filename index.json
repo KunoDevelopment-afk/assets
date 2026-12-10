@@ -10,7 +10,7 @@
                   {
                       "Title":  "UPDATE NOW",
                       "Repo":  "relixoff01",
-                      "Url":  "https://github.com/kunostorage/fstor1/releases/download/relixoff01/relixoff01.zip",
+                      "Url":  "https://github.com/KunoDevelopment-afk/relix/releases/download/relixoff01/relixoff01.zip",
                       "Exe":  "RelixOff.exe",
                       "Args":  "--tile",
                       "Description":  "Required update. Install to continue.",
