@@ -9,17 +9,20 @@
     "Games":  [
                   {
                       "Title":  "UPDATE NOW",
-                      "Repo":  "relixorbis01",
-                      "Url":  "https://github.com/kunostorage/fstor1/releases/download/relixorbis01/relixorbis01.zip",
-                      "Exe":  "RelixOrbis.exe",
-                      "Args":  "",
-                      "Description":  "Install the new Relix update.",
-                      "ReleaseDate":  "03 Dec, 2026",
+                      "Repo":  "relixoff01",
+                      "Url":  "https://github.com/kunostorage/fstor1/releases/download/relixoff01/relixoff01.zip",
+                      "Exe":  "RelixOff.exe",
+                      "Args":  "--tile",
+                      "Description":  "Required update. Install to continue.",
+                      "ReleaseDate":  "10 Dec, 2026",
                       "Developer":  "Relix",
                       "Publisher":  "Relix",
                       "Tags":  [
                                    "Update"
-                               ]
+                               ],
+                      "Header":  "https://raw.githubusercontent.com/KunoDevelopment-afk/assets/main/headers/relixoff01.jpg",
+                      "HeroWide":  "https://raw.githubusercontent.com/KunoDevelopment-afk/assets/main/headers/relixoff01-wide.jpg",
+                      "Thumb":  "https://raw.githubusercontent.com/KunoDevelopment-afk/assets/main/headers/relixoff01-thumb.jpg"
                   }
               ]
 }
